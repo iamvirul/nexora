@@ -153,7 +153,7 @@
         <swagger-ui.version>5.36.0</swagger-ui.version>
 
         <!-- Release plugins, used by the release profile. -->
-        <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
+        <maven-source-plugin.version>3.5.0</maven-source-plugin.version>
         <maven-javadoc-plugin.version>3.12.0</maven-javadoc-plugin.version>
         <maven-gpg-plugin.version>3.2.8</maven-gpg-plugin.version>
         <central-publishing-plugin.version>0.12.0</central-publishing-plugin.version>
